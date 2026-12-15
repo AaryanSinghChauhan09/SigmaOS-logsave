@@ -1,5 +1,5 @@
 use sigmaos_logsave::*;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 
 #[test]
 fn typescript_path_appends() {
