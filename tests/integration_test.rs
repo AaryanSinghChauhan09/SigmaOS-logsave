@@ -40,7 +40,10 @@ fn append_mode() {
     let dir = std::env::temp_dir().join(format!("logsavea{}", std::process::id()));
     std::fs::create_dir_all(&dir).unwrap();
     let log = dir.join("a.log");
-    let opts = LogsaveOptions { append: true, verbose: false };
+    let opts = LogsaveOptions {
+        append: true,
+        verbose: false,
+    };
     run_logged(&opts, &log, &["echo".into(), "one".into()]).unwrap();
     run_logged(&opts, &log, &["echo".into(), "two".into()]).unwrap();
     let content = std::fs::read_to_string(&log).unwrap();

@@ -120,7 +120,11 @@ pub fn run_logged(opts: &LogsaveOptions, logfile: &Path, argv: &[String]) -> Com
     let _ = io::stdout().flush();
 
     if opts.verbose {
-        eprintln!("logsave: wrote {} and {}", logfile.display(), typescript_path(logfile).display());
+        eprintln!(
+            "logsave: wrote {} and {}",
+            logfile.display(),
+            typescript_path(logfile).display()
+        );
     }
     Ok(status.code().unwrap_or(1))
 }
