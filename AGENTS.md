@@ -24,3 +24,7 @@ cargo fmt --check
   command, writes its stdout to `LOGFILE`, and a typescript copy with
   a start-time header to `LOGFILE.typescript` — the same pair
   mke2fs/dumpe2fs progress output produces.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-logsave-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
