@@ -1,6 +1,6 @@
 ---
 name: sigmaos-logsave-maintenance
-description: Maintain SigmaOS-logsave (system): logsave(1)-compatible command output logger (log + typescript)
+description: "Maintain SigmaOS-logsave (system): logsave(1)-compatible command output logger (log + typescript)"
 ---
 
 # SigmaOS-logsave Maintenance & Parity Skill
