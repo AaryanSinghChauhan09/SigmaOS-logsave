@@ -8,7 +8,7 @@ description = "logsave(1)-compatible command output logger (log + typescript)"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["logsave", "sigmaos-logsave"]
 depends_on = []
 
 [maturity]
