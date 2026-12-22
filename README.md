@@ -6,7 +6,7 @@ logsave(1)-compatible command output logger (log + typescript)
 - **Engine:** logsave
 - **Tier:** 2
 - **Language:** Rust
-- **Provides:** component
+- **Provides:** `logsave`, `sigmaos-logsave`
 
 Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
 multi-repository component ecosystem.
