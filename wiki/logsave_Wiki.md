@@ -6,7 +6,7 @@ logsave(1)-compatible command output logger (log + typescript)
 
 SigmaOS-logsave is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** implemented
 
-**Provides:** `component`
+**Provides:** `logsave`, `sigmaos-logsave`
 
 **Depends on:** (none)
 
