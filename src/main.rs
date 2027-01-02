@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-logsave — logsave(1)-compatible CLI.
 
 use sigmaos_logsave::{run_logged, ComponentError, LogsaveOptions};
