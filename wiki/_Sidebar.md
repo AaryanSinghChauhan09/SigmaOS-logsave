@@ -1,6 +1,7 @@
 ## SigmaOS-logsave
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-logsave — Development Plan
 - [logsave_Wiki](logsave_Wiki.md) — SigmaOS-logsave Component Wiki
 
 ## Fleet
